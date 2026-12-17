@@ -18,5 +18,5 @@ Pod::Spec.new do |s|
   s.dependency "Capacitor"
   s.dependency "ScanditCapacitorDatacaptureCore", "= #{version}"
   s.dependency "ScanditCapacitorDatacaptureBarcode", "= #{version}"
-  s.dependency "scandit-datacapture-frameworks-label", '= 8.7.5'
+  s.dependency "scandit-datacapture-frameworks-label", '= 8.7.6'
 end
